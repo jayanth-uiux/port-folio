@@ -1,0 +1,656 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Jayanth R | BCA Student Portfolio</title>
+  <meta name="description" content="Portfolio of Jayanth R, a first-year BCA student at Jain University Kochi." />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+
+  <!-- =====================================================
+       ICON SPRITE
+       Every icon is defined once here and reused with
+       <svg><use href="#i-name"></use></svg>.
+       The JavaScript adds glitch layers to any icon that has
+       the class "glitch-icon".
+       ===================================================== -->
+  <svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false">
+    <defs>
+      <symbol id="i-github" viewBox="0 0 24 24"><path d="M9 19c-4.3 1.4-4.3-2.5-6-3m12 5v-3.5c0-1 .1-1.4-.5-2 2.8-.3 5.5-1.4 5.5-6a4.6 4.6 0 0 0-1.3-3.2 4.2 4.2 0 0 0-.1-3.2s-1.1-.3-3.5 1.3a12.3 12.3 0 0 0-6.2 0C6.5 2.8 5.4 3.1 5.4 3.1a4.2 4.2 0 0 0-.1 3.2A4.6 4.6 0 0 0 4 9.5c0 4.6 2.7 5.7 5.5 6-.6.6-.6 1.2-.5 2V21"/></symbol>
+      <symbol id="i-linkedin" viewBox="0 0 24 24"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-4 0v7h-4v-7a6 6 0 0 1 6-6zM2 9h4v12H2zM4 2a2 2 0 1 1 0 4 2 2 0 0 1 0-4z"/></symbol>
+      <symbol id="i-mail" viewBox="0 0 24 24"><path d="M4 4h16a2 2 0 0 1 2 2v12a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2zm18 2-10 7L2 6"/></symbol>
+      <symbol id="i-pin" viewBox="0 0 24 24"><path d="M21 10c0 7-9 13-9 13S3 17 3 10a9 9 0 0 1 18 0zM12 7a3 3 0 1 0 0 6 3 3 0 0 0 0-6z"/></symbol>
+      <symbol id="i-code" viewBox="0 0 24 24"><path d="m16 18 6-6-6-6M8 6l-6 6 6 6"/></symbol>
+      <symbol id="i-download" viewBox="0 0 24 24"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4M7 10l5 5 5-5M12 15V3"/></symbol>
+      <symbol id="i-external" viewBox="0 0 24 24"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6M15 3h6v6M10 14 21 3"/></symbol>
+      <symbol id="i-sun" viewBox="0 0 24 24"><path d="M12 8a4 4 0 1 0 0 8 4 4 0 0 0 0-8zM12 1v2M12 21v2M4.2 4.2l1.4 1.4M18.4 18.4l1.4 1.4M1 12h2M21 12h2M4.2 19.8l1.4-1.4M18.4 5.6l1.4-1.4"/></symbol>
+      <symbol id="i-moon" viewBox="0 0 24 24"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></symbol>
+      <symbol id="i-up" viewBox="0 0 24 24"><path d="m18 15-6-6-6 6"/></symbol>
+      <symbol id="i-book" viewBox="0 0 24 24"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20V3H6.5A2.5 2.5 0 0 0 4 5.5zM4 19.5A2.5 2.5 0 0 0 6.5 22H20v-5"/></symbol>
+      <symbol id="i-rocket" viewBox="0 0 24 24"><path d="M4.5 16.5c-1.5 1.3-2 5-2 5s3.7-.5 5-2c.7-.8.7-2.1-.1-2.9a2.2 2.2 0 0 0-2.9-.1zM12 15l-3-3a22 22 0 0 1 2-4 12 12 0 0 1 11-6c0 2.7-.8 7.5-6 11a22 22 0 0 1-4 2zM9 12H4s.6-3 2-4c1.6-1 5 0 5 0M12 15v5s3-.6 4-2c1-1.6 0-5 0-5"/></symbol>
+      <symbol id="i-calendar" viewBox="0 0 24 24"><path d="M5 4h14a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2zM16 2v4M8 2v4M3 10h18"/></symbol>
+      <symbol id="i-award" viewBox="0 0 24 24"><path d="M12 2a7 7 0 1 0 0 14 7 7 0 0 0 0-14zM8.2 14 7 22l5-3 5 3-1.2-8"/></symbol>
+      <symbol id="i-bolt" viewBox="0 0 24 24"><path d="M13 2 3 14h9l-1 8 10-12h-9z"/></symbol>
+      <symbol id="i-image" viewBox="0 0 24 24"><path d="M5 3h14a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2zM8.5 8a1.5 1.5 0 1 0 0 3 1.5 1.5 0 0 0 0-3zM21 15l-5-5L5 21"/></symbol>
+      <symbol id="i-user" viewBox="0 0 24 24"><path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2M12 3a4 4 0 1 0 0 8 4 4 0 0 0 0-8z"/></symbol>
+      <symbol id="i-cap" viewBox="0 0 24 24"><path d="M22 10 12 5 2 10l10 5zM6 12v5c3 2.5 9 2.5 12 0v-5M22 10v6"/></symbol>
+    </defs>
+  </svg>
+
+  <a class="skip-link" href="#home">Skip to content</a>
+
+  <!-- =====================================================
+       NAVIGATION BAR
+       ===================================================== -->
+  <header class="site-header" id="header">
+    <nav class="navbar container" aria-label="Main navigation">
+      <a href="#home" class="logo glitch-text" data-text="JR//">JR//</a>
+
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#home" class="nav-link">Home</a></li>
+        <li><a href="#about" class="nav-link">About</a></li>
+        <li><a href="#skills" class="nav-link">Skills</a></li>
+        <li><a href="#achievements" class="nav-link">Achievements</a></li>
+        <li><a href="#projects" class="nav-link">Projects</a></li>
+        <li><a href="#certifications" class="nav-link">Certifications</a></li>
+        <li><a href="#activities" class="nav-link">Activities</a></li>
+        <li><a href="#contact" class="nav-link">Contact</a></li>
+      </ul>
+
+      <div class="nav-actions">
+        <button class="icon-btn" id="themeToggle" type="button" aria-label="Switch to light mode">
+          <svg class="icon glitch-icon" id="themeIcon"><use href="#i-sun"></use></svg>
+        </button>
+        <button class="icon-btn hamburger" id="hamburger" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="navLinks">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+
+    <!-- =====================================================
+         HERO SECTION
+         ===================================================== -->
+    <section class="hero" id="home">
+      <!-- Floating programming symbols (decorative) -->
+      <div class="floating-symbols" aria-hidden="true">
+        <span style="--x:8%;  --y:22%; --d:0s;   --s:2.2rem">&lt;/&gt;</span>
+        <span style="--x:88%; --y:18%; --d:1.2s; --s:1.8rem">{ }</span>
+        <span style="--x:14%; --y:74%; --d:2.1s; --s:1.6rem">0101</span>
+        <span style="--x:80%; --y:70%; --d:0.6s; --s:2.4rem">#</span>
+        <span style="--x:50%; --y:10%; --d:1.8s; --s:1.5rem">;</span>
+        <span style="--x:92%; --y:46%; --d:2.8s; --s:1.7rem">( )</span>
+        <span style="--x:4%;  --y:48%; --d:3.3s; --s:1.7rem">=&gt;</span>
+      </div>
+
+      <div class="container hero-grid">
+        <div class="hero-text">
+          <p class="hero-kicker">Hi, I'm</p>
+          <h1 class="hero-name glitch-text" data-text="JAYANTH R">JAYANTH R</h1>
+          <p class="hero-role">BCA 1st-Year Student &middot; <span id="typing"></span><span class="cursor" aria-hidden="true">|</span></p>
+          <p class="hero-college">
+            <svg class="icon glitch-icon"><use href="#i-cap"></use></svg>
+            Jain University, Kochi
+          </p>
+          <p class="hero-intro">
+            An enthusiastic BCA student passionate about programming, technology, problem-solving,
+            and building creative digital solutions. Currently exploring the world of computer
+            science and developing practical skills through projects and continuous learning.
+          </p>
+
+          <div class="hero-buttons">
+            <!-- Put your resume PDF next to index.html and name it resume.pdf -->
+            <a href="resume.pdf" download class="btn btn-primary">
+              <svg class="icon glitch-icon"><use href="#i-download"></use></svg> Download Resume
+            </a>
+            <a href="#projects" class="btn btn-outline">
+              <svg class="icon glitch-icon"><use href="#i-code"></use></svg> View My Projects
+            </a>
+          </div>
+
+          <div class="social-row">
+            <!-- Replace # with your real profile links -->
+            <a href="#" class="social-link placeholder-link" aria-label="GitHub profile">
+              <svg class="icon glitch-icon"><use href="#i-github"></use></svg>
+            </a>
+            <a href="#" class="social-link placeholder-link" aria-label="LinkedIn profile">
+              <svg class="icon glitch-icon"><use href="#i-linkedin"></use></svg>
+            </a>
+            <a href="#contact" class="social-link" aria-label="Go to contact section">
+              <svg class="icon glitch-icon"><use href="#i-mail"></use></svg>
+            </a>
+          </div>
+        </div>
+
+        <div class="hero-photo-wrap">
+          <!-- To use your photo, replace the placeholder div with:
+               <img src="images/profile.jpg" alt="Jayanth R" /> -->
+          <div class="photo-frame">
+            <div class="photo-placeholder" role="img" aria-label="Profile photo placeholder">
+              <svg class="icon glitch-icon big"><use href="#i-user"></use></svg>
+              <span>Add your photo<br /><small>images/profile.jpg</small></span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =====================================================
+         ABOUT ME + EDUCATION
+         ===================================================== -->
+    <section class="section" id="about">
+      <div class="container">
+        <h2 class="section-title glitch-text reveal" data-text="About Me">About Me</h2>
+        <p class="section-sub reveal">A first-year student with plenty of curiosity and a long list of things to build.</p>
+
+        <div class="about-grid">
+          <article class="card reveal">
+            <h3><svg class="icon glitch-icon"><use href="#i-book"></use></svg> Education and Why BCA</h3>
+            <p>I am a first-year BCA student at Jain University, Kochi. I chose BCA because I enjoy figuring out how software works and want to turn that curiosity into real skills. <em>(Sample text: write your own story.)</em></p>
+          </article>
+
+          <article class="card reveal">
+            <h3><svg class="icon glitch-icon"><use href="#i-code"></use></svg> Programming Interests</h3>
+            <p>I am exploring C, Python, Java and web development. I like small problems I can solve step by step, and I enjoy seeing a project run for the first time. <em>(Sample text: replace.)</em></p>
+          </article>
+
+          <article class="card reveal">
+            <h3><svg class="icon glitch-icon"><use href="#i-rocket"></use></svg> Learning Goals</h3>
+            <p>Build a strong base in data structures and algorithms, learn Git and GitHub properly, finish a project every semester, and join a hackathon. <em>(Sample text: replace.)</em></p>
+          </article>
+
+          <article class="card reveal">
+            <h3><svg class="icon glitch-icon"><use href="#i-bolt"></use></svg> Career Aspirations</h3>
+            <p>I am still exploring, but I am interested in software development and want to keep my options open as I learn more during the course. <em>(Sample text: replace.)</em></p>
+          </article>
+        </div>
+
+        <h3 class="subhead reveal">Education</h3>
+        <ol class="timeline">
+          <li class="timeline-item reveal">
+            <span class="timeline-dot"></span>
+            <div class="card">
+              <span class="tag">Current</span>
+              <h4>Bachelor of Computer Applications (BCA), First Year</h4>
+              <p>Jain University, Kochi</p>
+              <p class="muted">Expected graduation: 20XX <em>(replace)</em></p>
+            </div>
+          </li>
+          <li class="timeline-item reveal">
+            <span class="timeline-dot"></span>
+            <div class="card">
+              <span class="tag">Previous</span>
+              <h4>Higher Secondary (Class 12)</h4>
+              <p>Your school, board and stream <em>(replace)</em></p>
+              <p class="muted">Year: 20XX &middot; Score: XX% <em>(replace)</em></p>
+            </div>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- =====================================================
+         TECHNICAL SKILLS
+         Change data-level (0 to 100) to edit a bar.
+         Click x to remove a skill in the browser, or delete the
+         <li> here to remove it for good.
+         ===================================================== -->
+    <section class="section alt" id="skills">
+      <div class="container">
+        <h2 class="section-title glitch-text reveal" data-text="Technical Skills">Technical Skills</h2>
+        <p class="section-sub reveal">Beginner and developing skills. Remove anything you have not learned yet with the x button.</p>
+
+        <div class="skills-grid">
+
+          <article class="card skill-card reveal">
+            <h3><svg class="icon glitch-icon"><use href="#i-code"></use></svg> Programming Languages</h3>
+            <ul class="skill-list">
+              <li class="skill-item" data-level="45"><div class="skill-head"><span>C</span><button class="skill-remove" type="button" aria-label="Remove C">&times;</button></div><div class="bar"><div class="bar-fill"></div></div></li>
+              <li class="skill-item" data-level="40"><div class="skill-head"><span>Python</span><button class="skill-remove" type="button" aria-label="Remove Python">&times;</button></div><div class="bar"><div class="bar-fill"></div></div></li>
+              <li class="skill-item" data-level="25"><div class="skill-head"><span>Java</span><button class="skill-remove" type="button" aria-label="Remove Java">&times;</button></div><div class="bar"><div class="bar-fill"></div></div></li>
+              <li class="skill-item" data-level="35"><div class="skill-head"><span>JavaScript</span><button class="skill-remove" type="button" aria-label="Remove JavaScript">&times;</button></div><div class="bar"><div class="bar-fill"></div></div></li>
+            </ul>
+          </article>
+
+          <article class="card skill-card reveal">
+            <h3><svg class="icon glitch-icon"><use href="#i-image"></use></svg> Web Development</h3>
+            <ul class="skill-list">
+              <li class="skill-item" data-level="55"><div class="skill-head"><span>HTML</span><button class="skill-remove" type="button" aria-label="Remove HTML">&times;</button></div><div class="bar"><div class="bar-fill"></div></div></li>
+              <li class="skill-item" data-level="45"><div class="skill-head"><span>CSS</span><button class="skill-remove" type="button" aria-label="Remove CSS">&times;</button></div><div class="bar"><div class="bar-fill"></div></div></li>
+              <li class="skill-item" data-level="30"><div class="skill-head"><span>JavaScript</span><button class="skill-remove" type="button" aria-label="Remove JavaScript">&times;</button></div><div class="bar"><div class="bar-fill"></div></div></li>
+            </ul>
+          </article>
+
+          <article class="card skill-card reveal">
+            <h3><svg class="icon glitch-icon"><use href="#i-cap"></use></svg> CS Fundamentals</h3>
+            <ul class="skill-list">
+              <li class="skill-item" data-level="20"><div class="skill-head"><span>Data Structures and Algorithms</span><button class="skill-remove" type="button" aria-label="Remove Data Structures and Algorithms">&times;</button></div><div class="bar"><div class="bar-fill"></div></div></li>
+              <li class="skill-item" data-level="25"><div class="skill-head"><span>Object-Oriented Programming</span><button class="skill-remove" type="button" aria-label="Remove Object-Oriented Programming">&times;</button></div><div class="bar"><div class="bar-fill"></div></div></li>
+              <li class="skill-item" data-level="15"><div class="skill-head"><span>Database Management Systems</span><button class="skill-remove" type="button" aria-label="Remove Database Management Systems">&times;</button></div><div class="bar"><div class="bar-fill"></div></div></li>
+              <li class="skill-item" data-level="15"><div class="skill-head"><span>Computer Networks</span><button class="skill-remove" type="button" aria-label="Remove Computer Networks">&times;</button></div><div class="bar"><div class="bar-fill"></div></div></li>
+              <li class="skill-item" data-level="15"><div class="skill-head"><span>Operating Systems</span><button class="skill-remove" type="button" aria-label="Remove Operating Systems">&times;</button></div><div class="bar"><div class="bar-fill"></div></div></li>
+            </ul>
+          </article>
+
+          <article class="card skill-card reveal">
+            <h3><svg class="icon glitch-icon"><use href="#i-bolt"></use></svg> Tools and Platforms</h3>
+            <ul class="skill-list">
+              <li class="skill-item" data-level="30"><div class="skill-head"><span>Git and GitHub</span><button class="skill-remove" type="button" aria-label="Remove Git and GitHub">&times;</button></div><div class="bar"><div class="bar-fill"></div></div></li>
+              <li class="skill-item" data-level="55"><div class="skill-head"><span>VS Code</span><button class="skill-remove" type="button" aria-label="Remove VS Code">&times;</button></div><div class="bar"><div class="bar-fill"></div></div></li>
+              <li class="skill-item" data-level="20"><div class="skill-head"><span>MySQL</span><button class="skill-remove" type="button" aria-label="Remove MySQL">&times;</button></div><div class="bar"><div class="bar-fill"></div></div></li>
+              <li class="skill-item" data-level="15"><div class="skill-head"><span>Linux basics</span><button class="skill-remove" type="button" aria-label="Remove Linux basics">&times;</button></div><div class="bar"><div class="bar-fill"></div></div></li>
+            </ul>
+          </article>
+
+        </div>
+        <p class="note reveal">These levels are sample values. Edit <code>data-level</code> in index.html to match where you really are.</p>
+      </div>
+    </section>
+
+    <!-- =====================================================
+         ACHIEVEMENTS (main section)
+         ALL CARDS ARE SAMPLE PLACEHOLDERS. Replace them with real
+         achievements only, and delete any card you do not need.
+         data-category must match a filter button below.
+         ===================================================== -->
+    <section class="section achievements" id="achievements">
+      <div class="container">
+        <h2 class="section-title glitch-text reveal" data-text="Achievements">Achievements</h2>
+        <p class="section-sub reveal">Milestones from my BCA journey. The cards below are labeled samples, ready to be replaced with real achievements.</p>
+
+        <div class="filter-bar reveal" role="group" aria-label="Filter achievements by category">
+          <button class="filter-btn active" type="button" data-filter="all">All</button>
+          <button class="filter-btn" type="button" data-filter="academic">Academic</button>
+          <button class="filter-btn" type="button" data-filter="programming">Programming</button>
+          <button class="filter-btn" type="button" data-filter="project">Projects</button>
+          <button class="filter-btn" type="button" data-filter="event">Technical Events</button>
+          <button class="filter-btn" type="button" data-filter="learning">Learning</button>
+          <button class="filter-btn" type="button" data-filter="leadership">Leadership</button>
+        </div>
+
+        <div class="achievement-grid" id="achievementGrid">
+
+          <article class="card ach-card reveal" data-category="academic">
+            <div class="ach-proof" role="img" aria-label="Certificate or proof image placeholder"><svg class="icon glitch-icon"><use href="#i-image"></use></svg><span>Proof image</span></div>
+            <div class="ach-body">
+              <div class="ach-meta"><span class="tag">Academic</span><span class="sample-badge">Sample</span></div>
+              <h3>Semester 1 Result Highlight</h3>
+              <p>Describe your semester result, subject top score or department recognition here.</p>
+              <p class="ach-date"><svg class="icon"><use href="#i-calendar"></use></svg> Academic Year 20XX-XX</p>
+              <a href="#" class="text-link placeholder-link">View proof <svg class="icon"><use href="#i-external"></use></svg></a>
+            </div>
+          </article>
+
+          <article class="card ach-card reveal" data-category="programming">
+            <div class="ach-proof" role="img" aria-label="HackerRank profile screenshot placeholder"><svg class="icon glitch-icon"><use href="#i-image"></use></svg><span>Proof image</span></div>
+            <div class="ach-body">
+              <div class="ach-meta"><span class="tag">Programming</span><span class="sample-badge">Sample</span></div>
+              <h3>HackerRank Practice Problems</h3>
+              <p>Add the number of problems you solved or the badge you earned. Only write what is true.</p>
+              <p class="ach-date"><svg class="icon"><use href="#i-calendar"></use></svg> Month 20XX</p>
+              <a href="#" class="text-link placeholder-link">View profile <svg class="icon"><use href="#i-external"></use></svg></a>
+            </div>
+          </article>
+
+          <article class="card ach-card reveal" data-category="project">
+            <div class="ach-proof" role="img" aria-label="Project screenshot placeholder"><svg class="icon glitch-icon"><use href="#i-image"></use></svg><span>Proof image</span></div>
+            <div class="ach-body">
+              <div class="ach-meta"><span class="tag">Project</span><span class="sample-badge">Sample</span></div>
+              <h3>Built My Personal Portfolio</h3>
+              <p>Designed and coded this website using HTML, CSS and vanilla JavaScript.</p>
+              <p class="ach-date"><svg class="icon"><use href="#i-calendar"></use></svg> Academic Year 20XX-XX</p>
+              <a href="#projects" class="text-link">See projects <svg class="icon"><use href="#i-external"></use></svg></a>
+            </div>
+          </article>
+
+          <article class="card ach-card reveal" data-category="event">
+            <div class="ach-proof" role="img" aria-label="Event certificate placeholder"><svg class="icon glitch-icon"><use href="#i-image"></use></svg><span>Proof image</span></div>
+            <div class="ach-body">
+              <div class="ach-meta"><span class="tag">Technical Event</span><span class="sample-badge">Sample</span></div>
+              <h3>Hackathon or Workshop Participation</h3>
+              <p>Name the event, what you built or learned, and your role in the team.</p>
+              <p class="ach-date"><svg class="icon"><use href="#i-calendar"></use></svg> Month 20XX</p>
+              <a href="#" class="text-link placeholder-link">Event link <svg class="icon"><use href="#i-external"></use></svg></a>
+            </div>
+          </article>
+
+          <article class="card ach-card reveal" data-category="learning">
+            <div class="ach-proof" role="img" aria-label="Course certificate placeholder"><svg class="icon glitch-icon"><use href="#i-image"></use></svg><span>Proof image</span></div>
+            <div class="ach-body">
+              <div class="ach-meta"><span class="tag">Learning</span><span class="sample-badge">Sample</span></div>
+              <h3>Completed an Online Course</h3>
+              <p>Add the course name and platform (NPTEL, Coursera, freeCodeCamp...) once you finish it.</p>
+              <p class="ach-date"><svg class="icon"><use href="#i-calendar"></use></svg> Month 20XX</p>
+              <a href="#certifications" class="text-link">See certificates <svg class="icon"><use href="#i-external"></use></svg></a>
+            </div>
+          </article>
+
+          <article class="card ach-card reveal" data-category="leadership">
+            <div class="ach-proof" role="img" aria-label="Volunteering photo placeholder"><svg class="icon glitch-icon"><use href="#i-image"></use></svg><span>Proof image</span></div>
+            <div class="ach-body">
+              <div class="ach-meta"><span class="tag">Leadership</span><span class="sample-badge">Sample</span></div>
+              <h3>Volunteered at a College Tech Event</h3>
+              <p>Describe how you helped organize, teach or support other students.</p>
+              <p class="ach-date"><svg class="icon"><use href="#i-calendar"></use></svg> Month 20XX</p>
+              <a href="#" class="text-link placeholder-link">Add link <svg class="icon"><use href="#i-external"></use></svg></a>
+            </div>
+          </article>
+
+        </div>
+        <p class="note reveal">To add more, copy any <code>&lt;article class="card ach-card"&gt;</code> block, paste it inside the grid and edit the text.</p>
+      </div>
+    </section>
+
+    <!-- =====================================================
+         PROJECTS
+         ===================================================== -->
+    <section class="section alt" id="projects">
+      <div class="container">
+        <h2 class="section-title glitch-text reveal" data-text="Projects">Projects</h2>
+        <p class="section-sub reveal">Beginner project ideas. Add real links when each one is built.</p>
+
+        <div class="project-grid">
+
+          <article class="card project-card reveal">
+            <div class="project-preview" role="img" aria-label="Portfolio website preview placeholder"><svg class="icon glitch-icon big"><use href="#i-image"></use></svg></div>
+            <h3>Personal Portfolio Website</h3>
+            <p>A responsive site that introduces me and shows my work.</p>
+            <ul class="chips"><li>HTML</li><li>CSS</li><li>JavaScript</li></ul>
+            <p class="project-more">Sections, dark and light mode, form validation. Edit this text.</p>
+            <div class="card-actions">
+              <a href="#" class="btn btn-small btn-outline placeholder-link"><svg class="icon glitch-icon"><use href="#i-github"></use></svg> GitHub</a>
+              <a href="#" class="btn btn-small btn-primary placeholder-link"><svg class="icon glitch-icon"><use href="#i-external"></use></svg> Live Demo</a>
+              <button class="btn btn-small btn-ghost toggle-more" type="button" aria-expanded="false">Details</button>
+            </div>
+          </article>
+
+          <article class="card project-card reveal">
+            <div class="project-preview" role="img" aria-label="Calculator preview placeholder"><svg class="icon glitch-icon big"><use href="#i-image"></use></svg></div>
+            <h3>Simple Calculator</h3>
+            <p>Basic arithmetic operations in the browser.</p>
+            <ul class="chips"><li>HTML</li><li>CSS</li><li>JavaScript</li></ul>
+            <p class="project-more">Add, subtract, multiply, divide and clear. Edit this text.</p>
+            <div class="card-actions">
+              <a href="#" class="btn btn-small btn-outline placeholder-link"><svg class="icon glitch-icon"><use href="#i-github"></use></svg> GitHub</a>
+              <a href="#" class="btn btn-small btn-primary placeholder-link"><svg class="icon glitch-icon"><use href="#i-external"></use></svg> Live Demo</a>
+              <button class="btn btn-small btn-ghost toggle-more" type="button" aria-expanded="false">Details</button>
+            </div>
+          </article>
+
+          <article class="card project-card reveal">
+            <div class="project-preview" role="img" aria-label="Student record system preview placeholder"><svg class="icon glitch-icon big"><use href="#i-image"></use></svg></div>
+            <h3>Student Record Management System</h3>
+            <p>Add, view, update and delete student records.</p>
+            <ul class="chips"><li>Python</li></ul>
+            <p class="project-more">A command-line program that stores records. Edit this text.</p>
+            <div class="card-actions">
+              <a href="#" class="btn btn-small btn-outline placeholder-link"><svg class="icon glitch-icon"><use href="#i-github"></use></svg> GitHub</a>
+              <a href="#" class="btn btn-small btn-primary placeholder-link"><svg class="icon glitch-icon"><use href="#i-external"></use></svg> Live Demo</a>
+              <button class="btn btn-small btn-ghost toggle-more" type="button" aria-expanded="false">Details</button>
+            </div>
+          </article>
+
+          <article class="card project-card reveal">
+            <div class="project-preview" role="img" aria-label="To-do list preview placeholder"><svg class="icon glitch-icon big"><use href="#i-image"></use></svg></div>
+            <h3>To-Do List Application</h3>
+            <p>Add and complete daily tasks.</p>
+            <ul class="chips"><li>JavaScript</li><li>HTML</li><li>CSS</li></ul>
+            <p class="project-more">Add, tick off and delete tasks. Edit this text.</p>
+            <div class="card-actions">
+              <a href="#" class="btn btn-small btn-outline placeholder-link"><svg class="icon glitch-icon"><use href="#i-github"></use></svg> GitHub</a>
+              <a href="#" class="btn btn-small btn-primary placeholder-link"><svg class="icon glitch-icon"><use href="#i-external"></use></svg> Live Demo</a>
+              <button class="btn btn-small btn-ghost toggle-more" type="button" aria-expanded="false">Details</button>
+            </div>
+          </article>
+
+          <article class="card project-card reveal">
+            <div class="project-preview" role="img" aria-label="Library system preview placeholder"><svg class="icon glitch-icon big"><use href="#i-image"></use></svg></div>
+            <h3>Library Management System</h3>
+            <p>Track books, members and issue dates.</p>
+            <ul class="chips"><li>Python</li><li>MySQL</li></ul>
+            <p class="project-more">A database-driven app. Edit this text once it is built.</p>
+            <div class="card-actions">
+              <a href="#" class="btn btn-small btn-outline placeholder-link"><svg class="icon glitch-icon"><use href="#i-github"></use></svg> GitHub</a>
+              <a href="#" class="btn btn-small btn-primary placeholder-link"><svg class="icon glitch-icon"><use href="#i-external"></use></svg> Live Demo</a>
+              <button class="btn btn-small btn-ghost toggle-more" type="button" aria-expanded="false">Details</button>
+            </div>
+          </article>
+
+          <article class="card project-card reveal">
+            <div class="project-preview" role="img" aria-label="Number guessing game preview placeholder"><svg class="icon glitch-icon big"><use href="#i-image"></use></svg></div>
+            <h3>Number Guessing Game</h3>
+            <p>The computer picks a number and you guess it.</p>
+            <ul class="chips"><li>Python</li></ul>
+            <p class="project-more">Uses random numbers, loops and conditions. Edit this text.</p>
+            <div class="card-actions">
+              <a href="#" class="btn btn-small btn-outline placeholder-link"><svg class="icon glitch-icon"><use href="#i-github"></use></svg> GitHub</a>
+              <a href="#" class="btn btn-small btn-primary placeholder-link"><svg class="icon glitch-icon"><use href="#i-external"></use></svg> Live Demo</a>
+              <button class="btn btn-small btn-ghost toggle-more" type="button" aria-expanded="false">Details</button>
+            </div>
+          </article>
+
+          <article class="card project-card reveal">
+            <div class="project-preview" role="img" aria-label="Tic-Tac-Toe preview placeholder"><svg class="icon glitch-icon big"><use href="#i-image"></use></svg></div>
+            <h3>Tic-Tac-Toe Game</h3>
+            <p>A two-player game in the browser.</p>
+            <ul class="chips"><li>HTML</li><li>CSS</li><li>JavaScript</li></ul>
+            <p class="project-more">Win detection and a restart button. Edit this text.</p>
+            <div class="card-actions">
+              <a href="#" class="btn btn-small btn-outline placeholder-link"><svg class="icon glitch-icon"><use href="#i-github"></use></svg> GitHub</a>
+              <a href="#" class="btn btn-small btn-primary placeholder-link"><svg class="icon glitch-icon"><use href="#i-external"></use></svg> Live Demo</a>
+              <button class="btn btn-small btn-ghost toggle-more" type="button" aria-expanded="false">Details</button>
+            </div>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- =====================================================
+         CERTIFICATIONS (sample placeholders)
+         Put certificate images in /images and set data-image to
+         the file path, e.g. data-image="images/python-cert.jpg"
+         ===================================================== -->
+    <section class="section" id="certifications">
+      <div class="container">
+        <h2 class="section-title glitch-text reveal" data-text="Certifications">Certifications</h2>
+        <p class="section-sub reveal">Certificate slots ready for real credentials. Nothing here counts until you replace it.</p>
+
+        <div class="cert-grid">
+          <article class="card cert-card reveal">
+            <svg class="icon glitch-icon big"><use href="#i-award"></use></svg>
+            <span class="sample-badge">Sample</span>
+            <h3>Programming Fundamentals</h3>
+            <p class="muted">Issuer: Organization name</p>
+            <p class="muted">Completed: Month 20XX</p>
+            <button class="btn btn-small btn-outline cert-view" type="button" data-title="Programming Fundamentals" data-issuer="Organization name" data-date="Month 20XX" data-image="">View Certificate</button>
+          </article>
+
+          <article class="card cert-card reveal">
+            <svg class="icon glitch-icon big"><use href="#i-award"></use></svg>
+            <span class="sample-badge">Sample</span>
+            <h3>Python Course</h3>
+            <p class="muted">Issuer: Organization name</p>
+            <p class="muted">Completed: Month 20XX</p>
+            <button class="btn btn-small btn-outline cert-view" type="button" data-title="Python Course" data-issuer="Organization name" data-date="Month 20XX" data-image="">View Certificate</button>
+          </article>
+
+          <article class="card cert-card reveal">
+            <svg class="icon glitch-icon big"><use href="#i-award"></use></svg>
+            <span class="sample-badge">Sample</span>
+            <h3>Web Development Basics</h3>
+            <p class="muted">Issuer: Organization name</p>
+            <p class="muted">Completed: Month 20XX</p>
+            <button class="btn btn-small btn-outline cert-view" type="button" data-title="Web Development Basics" data-issuer="Organization name" data-date="Month 20XX" data-image="">View Certificate</button>
+          </article>
+
+          <article class="card cert-card reveal">
+            <svg class="icon glitch-icon big"><use href="#i-award"></use></svg>
+            <span class="sample-badge">Sample</span>
+            <h3>Database Basics (SQL)</h3>
+            <p class="muted">Issuer: Organization name</p>
+            <p class="muted">Completed: Month 20XX</p>
+            <button class="btn btn-small btn-outline cert-view" type="button" data-title="Database Basics (SQL)" data-issuer="Organization name" data-date="Month 20XX" data-image="">View Certificate</button>
+          </article>
+
+          <article class="card cert-card reveal">
+            <svg class="icon glitch-icon big"><use href="#i-award"></use></svg>
+            <span class="sample-badge">Sample</span>
+            <h3>Technical Workshop</h3>
+            <p class="muted">Issuer: College or organizer</p>
+            <p class="muted">Attended: Month 20XX</p>
+            <button class="btn btn-small btn-outline cert-view" type="button" data-title="Technical Workshop" data-issuer="College or organizer" data-date="Month 20XX" data-image="">View Certificate</button>
+          </article>
+
+          <article class="card cert-card reveal">
+            <svg class="icon glitch-icon big"><use href="#i-award"></use></svg>
+            <span class="sample-badge">Sample</span>
+            <h3>Online Course Completion</h3>
+            <p class="muted">Issuer: NPTEL, Coursera or other</p>
+            <p class="muted">Completed: Month 20XX</p>
+            <button class="btn btn-small btn-outline cert-view" type="button" data-title="Online Course Completion" data-issuer="NPTEL, Coursera or other" data-date="Month 20XX" data-image="">View Certificate</button>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- =====================================================
+         WORKSHOPS AND ACTIVITIES (timeline, sample entries)
+         ===================================================== -->
+    <section class="section alt" id="activities">
+      <div class="container">
+        <h2 class="section-title glitch-text reveal" data-text="Activities">Activities</h2>
+        <p class="section-sub reveal">Workshops, events and community involvement. Sample entries: replace them with what you actually attended.</p>
+
+        <ol class="timeline">
+          <li class="timeline-item reveal">
+            <span class="timeline-dot"></span>
+            <div class="card">
+              <div class="ach-meta"><span class="tag">Workshop</span><span class="sample-badge">Sample</span></div>
+              <h4>College Technical Workshop</h4>
+              <p>What the workshop covered and what you learned.</p>
+              <p class="ach-date"><svg class="icon"><use href="#i-calendar"></use></svg> Month 20XX</p>
+            </div>
+          </li>
+          <li class="timeline-item reveal">
+            <span class="timeline-dot"></span>
+            <div class="card">
+              <div class="ach-meta"><span class="tag">Seminar</span><span class="sample-badge">Sample</span></div>
+              <h4>Technical Seminar</h4>
+              <p>Topic, speaker and your key takeaway.</p>
+              <p class="ach-date"><svg class="icon"><use href="#i-calendar"></use></svg> Month 20XX</p>
+            </div>
+          </li>
+          <li class="timeline-item reveal">
+            <span class="timeline-dot"></span>
+            <div class="card">
+              <div class="ach-meta"><span class="tag">Hackathon</span><span class="sample-badge">Sample</span></div>
+              <h4>Hackathon or Coding Bootcamp</h4>
+              <p>Team, problem statement and your contribution.</p>
+              <p class="ach-date"><svg class="icon"><use href="#i-calendar"></use></svg> Month 20XX</p>
+            </div>
+          </li>
+          <li class="timeline-item reveal">
+            <span class="timeline-dot"></span>
+            <div class="card">
+              <div class="ach-meta"><span class="tag">Tech Fest</span><span class="sample-badge">Sample</span></div>
+              <h4>Department Activity or Tech Fest</h4>
+              <p>Events you joined, helped run or competed in.</p>
+              <p class="ach-date"><svg class="icon"><use href="#i-calendar"></use></svg> Month 20XX</p>
+            </div>
+          </li>
+          <li class="timeline-item reveal">
+            <span class="timeline-dot"></span>
+            <div class="card">
+              <div class="ach-meta"><span class="tag">Community</span><span class="sample-badge">Sample</span></div>
+              <h4>Volunteering and Peer Learning</h4>
+              <p>Sessions you helped with or study groups you joined.</p>
+              <p class="ach-date"><svg class="icon"><use href="#i-calendar"></use></svg> Month 20XX</p>
+            </div>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- =====================================================
+         CONTACT
+         ===================================================== -->
+    <section class="section" id="contact">
+      <div class="container">
+        <h2 class="section-title glitch-text reveal" data-text="Contact">Contact</h2>
+        <p class="section-sub reveal">Want to talk about projects, study groups or opportunities? Reach out.</p>
+
+        <div class="contact-grid">
+          <div class="contact-info reveal">
+            <ul class="contact-list">
+              <li><svg class="icon glitch-icon"><use href="#i-mail"></use></svg> <a href="mailto:your.email@example.com" id="emailLink">your.email@example.com</a></li>
+              <li><svg class="icon glitch-icon"><use href="#i-linkedin"></use></svg> <a href="#" class="placeholder-link">linkedin.com/in/your-profile</a></li>
+              <li><svg class="icon glitch-icon"><use href="#i-github"></use></svg> <a href="#" class="placeholder-link">github.com/your-username</a></li>
+              <li><svg class="icon glitch-icon"><use href="#i-pin"></use></svg> <span>Kochi, Kerala, India</span></li>
+            </ul>
+          </div>
+
+          <!-- Validated in the browser only. There is no server, so nothing is
+               sent until you connect a backend or a form service. After the
+               checks pass, the button opens your email app with the message filled in. -->
+          <form class="card contact-form reveal" id="contactForm" novalidate>
+            <div class="field">
+              <label for="name">Name</label>
+              <input type="text" id="name" name="name" autocomplete="name" />
+              <small class="error" id="nameError" role="alert"></small>
+            </div>
+            <div class="field">
+              <label for="email">Email</label>
+              <input type="email" id="email" name="email" autocomplete="email" />
+              <small class="error" id="emailError" role="alert"></small>
+            </div>
+            <div class="field">
+              <label for="subject">Subject</label>
+              <input type="text" id="subject" name="subject" />
+              <small class="error" id="subjectError" role="alert"></small>
+            </div>
+            <div class="field">
+              <label for="message">Message</label>
+              <textarea id="message" name="message" rows="5"></textarea>
+              <small class="error" id="messageError" role="alert"></small>
+            </div>
+            <button type="submit" class="btn btn-primary">
+              <svg class="icon glitch-icon"><use href="#i-mail"></use></svg> Check and Open Email
+            </button>
+            <p class="form-status" id="formStatus" role="status"></p>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <p>&copy; <span id="year">2026</span> Jayanth R &middot; BCA, Jain University Kochi</p>
+    <p class="muted">Built with HTML, CSS and vanilla JavaScript.</p>
+  </footer>
+
+  <!-- Back to top -->
+  <button class="back-top" id="backTop" type="button" aria-label="Back to top">
+    <svg class="icon glitch-icon"><use href="#i-up"></use></svg>
+  </button>
+
+  <!-- Certificate preview window -->
+  <div class="modal" id="certModal" role="dialog" aria-modal="true" aria-labelledby="certTitle" hidden>
+    <div class="modal-box">
+      <button class="icon-btn modal-close" id="certClose" type="button" aria-label="Close preview">&times;</button>
+      <div class="modal-image" id="certImage"></div>
+      <h3 id="certTitle"></h3>
+      <p class="muted" id="certMeta"></p>
+    </div>
+  </div>
+
+  <!-- Small message popup -->
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script src="js/script.js"></script>
+</body>
+</html>
